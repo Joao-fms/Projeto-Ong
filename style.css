@@ -1,0 +1,99 @@
+/* Dark theme - Sistema de Design */
+:root{
+  --c-bg: #0b0f13;
+  --c-surface: #0f1720;
+  --c-primary: #2563eb;
+  --c-primary-700: #1e4fd1;
+  --c-secondary: #f97316;
+  --c-accent: #10b981;
+  --c-muted: #94a3b8;
+  --c-white:#ffffff;
+  --c-black:#000000;
+  --c-danger:#ef4444;
+
+  --fs-hero:48px;
+  --fs-xl:32px;
+  --fs-lg:20px;
+  --fs-md:16px;
+  --fs-sm:14px;
+
+  --space-8:8px;
+  --space-12:12px;
+  --space-16:16px;
+  --space-24:24px;
+  --space-32:32px;
+  --space-48:48px;
+  --space-64:64px;
+
+  --container-width:1200px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:linear-gradient(180deg,var(--c-bg),#071018);
+  color:var(--c-white);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.4;
+  font-size:16px;
+}
+
+/* Layout */
+.container{max-width:var(--container-width);margin:0 auto;padding:0 var(--space-16)}
+
+/* Header */
+.site-header{background:transparent;padding:var(--space-16) 0;border-bottom:1px solid rgba(255,255,255,0.04)}
+.header-inner{display:flex;gap:var(--space-16);align-items:center;justify-content:space-between}
+.brand h1{margin:0;font-size:var(--fs-lg);color:var(--c-white)}
+.tagline{margin:0;font-size:var(--fs-sm);color:var(--c-muted)}
+
+/* Nav */
+.main-nav{display:flex}
+.nav-list{list-style:none;margin:0;padding:0;display:flex;gap:var(--space-12);align-items:center}
+.nav-list a{display:inline-block;padding:var(--space-8) var(--space-12);text-decoration:none;color:var(--c-muted);border-radius:8px}
+.nav-list a:focus, .nav-list a:hover{background:rgba(255,255,255,0.03);color:var(--c-white);outline:none}
+
+/* Hero */
+.hero{padding:var(--space-64) 0}
+.hero-grid{display:grid;grid-template-columns:1fr 520px;gap:var(--space-32);align-items:center}
+.hero-content h2{font-size:var(--fs-hero);margin:0 0 var(--space-16);line-height:1.02}
+.hero-content p{font-size:var(--fs-lg);color:var(--c-muted)}
+
+/* Buttons */
+.btn{appearance:none;border:0;background:var(--c-primary);color:var(--c-white);padding:12px 18px;border-radius:12px;cursor:pointer;font-weight:600;box-shadow:0 6px 18px rgba(37,99,235,0.12)}
+.btn--ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--c-white)}
+
+/* Cards */
+.card-grid{display:grid;gap:var(--space-24);grid-template-columns:repeat(3,1fr)}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.03);display:flex;flex-direction:column;backdrop-filter: blur(4px)}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
+.card-content{padding:var(--space-16)}
+.card h3{margin:0 0 var(--space-8);font-size:20px;color:var(--c-white)}
+.card p{margin:0;color:var(--c-muted)}
+
+/* Badges */
+.badge{background:var(--c-primary);color:var(--c-white);padding:6px 10px;border-radius:999px;font-size:13px}
+.tag{background:rgba(16,185,129,0.08);color:var(--c-accent);padding:4px 8px;border-radius:8px;font-size:12px}
+
+/* Grid helpers */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-16)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-16)}
+
+/* Modal */
+.modal{position:fixed;inset:0;background:rgba(2,6,23,0.6);display:none;align-items:center;justify-content:center;padding:var(--space-24)}
+.modal[aria-hidden="false"]{display:flex}
+.modal-inner{background:linear-gradient(180deg,#0b1320,#0a0f16);padding:var(--space-24);border-radius:12px;max-width:640px;width:100%;box-shadow:0 12px 40px rgba(0,0,0,0.6)}
+
+/* Footer */
+.site-footer{padding:var(--space-24) 0;border-top:1px solid rgba(255,255,255,0.03);margin-top:var(--space-48);color:var(--c-muted)}
+
+/* Responsive */
+@media (max-width:768px){
+  .hero-grid{grid-template-columns:1fr;gap:var(--space-24);padding-bottom:var(--space-24)}
+  .card-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+}

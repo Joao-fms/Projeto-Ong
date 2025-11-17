@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plataforma ONG - Projetos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <h1>Plataforma ONG</h1>
+      </a>
+      <nav class="main-nav" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li class="has-sub"><a href="projetos.html">Projetos ▾</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section" id="projetos">
+      <h2>Projetos</h2>
+      <p>Lista de projetos com sistema de filtros (simulado).</p>
+
+      <div class="filters">
+        <label class="filter">
+          <input type="checkbox" checked> Educação
+        </label>
+        <label class="filter">
+          <input type="checkbox" checked> Saúde
+        </label>
+        <label class="filter">
+          <input type="checkbox"> Sustentabilidade
+        </label>
+      </div>
+
+      <div class="card-grid" aria-live="polite">
+        <article class="card">
+          <img src="images/oficina-educativa.jpg" alt="Oficina Educativa">
+          <div class="card-content">
+            <h3>Oficinas para Jovens <span class="badge">Novo</span></h3>
+            <p>Oficinas de tecnologia e empregabilidade.</p>
+            <div class="card-actions">
+              <a class="btn btn--small" href="#">Ver mais</a>
+              <button class="btn btn--ghost btn--small">Inscrever</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/saude.jpg" alt="Saúde Comunitária">
+          <div class="card-content">
+            <h3>Feira de Saúde <span class="badge">Campanha</span></h3>
+            <p>Campanhas de vacinação e orientação.</p>
+            <div class="card-actions">
+              <a class="btn btn--small" href="#">Ver mais</a>
+              <button class="btn btn--ghost btn--small">Inscrever</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Plataforma ONG</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

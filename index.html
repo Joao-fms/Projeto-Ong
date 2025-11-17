@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plataforma ONG - Início</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <h1>Plataforma ONG</h1>
+        <p class="tagline">Conectando solidariedade, tecnologia e impacto social</p>
+      </a>
+
+      <button class="btn btn--ghost nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+        <span class="sr-only">Abrir menu</span>
+        ☰
+      </button>
+
+      <nav id="mainNav" class="main-nav" aria-label="Menu principal" aria-hidden="true">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li class="has-sub">
+            <a href="projetos.html" aria-haspopup="true" aria-expanded="false">Projetos ▾</a>
+            <ul class="sub-menu">
+              <li><a href="projetos.html#educacao">Oficinas</a></li>
+              <li><a href="projetos.html#saude">Saúde</a></li>
+              <li><a href="projetos.html#sustentavel">Sustentabilidade</a></li>
+            </ul>
+          </li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+          <li><button class="btn" id="donateBtn">Doe</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-content" data-aos>
+          <h2>Impacto real — comunidades transformadas</h2>
+          <p>Projetos que unem pessoas, recursos e tecnologia para gerar mudanças sustentáveis.</p>
+          <div class="hero-actions" style="margin-top:24px;display:flex;gap:12px">
+            <a class="btn" href="projetos.html">Conheça os projetos</a>
+            <a class="btn btn--ghost" href="cadastro.html">Participe</a>
+          </div>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <img src="images/oficina-educativa.jpg" alt="Imagem principal" style="width:100%;border-radius:12px;display:block">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="areas">
+      <h2 id="areas">Nossas Áreas de Atuação</h2>
+      <div class="card-grid">
+        <article class="card">
+          <img src="images/oficina-educativa.jpg" alt="Oficina Educativa">
+          <div class="card-content">
+            <h3>Oficinas Educativas <span class="badge">Educação</span></h3>
+            <p>Capacitações para jovens e adultos, incentivando o aprendizado contínuo.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/saude.jpg" alt="Saúde Comunitária">
+          <div class="card-content">
+            <h3>Saúde Comunitária <span class="badge">Saúde</span></h3>
+            <p>Atendimento médico, campanhas de vacinação e orientação de saúde.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/sustentavel.jpg" alt="Projetos Sustentáveis">
+          <div class="card-content">
+            <h3>Projetos Sustentáveis <span class="badge">Meio Ambiente</span></h3>
+            <p>Iniciativas que unem tecnologia e meio ambiente para um futuro mais verde.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="call">
+      <h2 id="call">Participe — Formas de colaborar</h2>
+      <div class="grid-3" style="margin-top:16px">
+        <div class="card card--compact">
+          <h4>Voluntariado</h4>
+          <p>Junte-se às nossas equipes locais para executar projetos no campo.</p>
+          <a class="btn" href="cadastro.html">Quero me voluntariar</a>
+        </div>
+        <div class="card card--compact">
+          <h4>Doações</h4>
+          <p>Contribuições financeiras ou materiais para manter as ações.</p>
+          <button class="btn" id="donateBtn2">Doar agora</button>
+        </div>
+        <div class="card card--compact">
+          <h4>Parcerias</h4>
+          <p>Empresas e instituições que colaboram em projetos de impacto.</p>
+          <a class="btn btn--ghost" href="projetos.html">Saiba mais</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Plataforma ONG — Desenvolvido por alunos de Front-End</p>
+      <div class="footer-links">
+        <a href="#" style="color:var(--c-muted)">Política de Privacidade</a>
+        <a href="#" style="color:var(--c-muted)">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="donateModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-inner" role="document">
+      <button class="modal-close" aria-label="Fechar">✕</button>
+      <h3>Doe para nossos projetos</h3>
+      <p>Escolha um valor simbólico para apoiar as ações comunitárias.</p>
+      <div class="modal-actions">
+        <button class="btn">Doar R$10</button>
+        <button class="btn">Doar R$50</button>
+        <button class="btn btn--ghost modal-close">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

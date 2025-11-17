@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plataforma ONG - Cadastro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><h1>Plataforma ONG</h1></a>
+      <nav class="main-nav" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Cadastro</h2>
+      <form id="signupForm" class="form" novalidate>
+        <div class="form-grid">
+          <label>
+            <span>Nome completo</span>
+            <input type="text" name="name" required minlength="3" />
+            <small class="error">Campo obrigatório (min 3 caracteres)</small>
+          </label>
+
+          <label>
+            <span>E‑mail</span>
+            <input type="email" name="email" required />
+            <small class="error">Insira um e‑mail válido</small>
+          </label>
+
+          <label>
+            <span>Telefone</span>
+            <input type="tel" name="phone" />
+            <small class="hint">Opcional</small>
+          </label>
+
+          <label>
+            <span>Interesse</span>
+            <select name="interest" required>
+              <option value="">Escolha...</option>
+              <option value="voluntariado">Voluntariado</option>
+              <option value="doacao">Doação</option>
+              <option value="parceria">Parceria</option>
+            </select>
+            <small class="error">Selecione uma opção</small>
+          </label>
+        </div>
+
+        <div class="form-actions" style="margin-top:16px">
+          <button class="btn" type="submit">Enviar</button>
+          <button class="btn btn--ghost" type="reset">Limpar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Plataforma ONG</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
